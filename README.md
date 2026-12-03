@@ -24,6 +24,7 @@ Marimo **source** notebooks live in [ECE335/interactive-notebooks](https://githu
 | MOS Capacitor | [lectures/mos-capacitor](https://github.com/ECE335/interactive-notebooks/tree/main/lectures/mos-capacitor) | [ece335.github.io/mos-capacitor](https://ece335.github.io/mos-capacitor) |
 | MOSFET I–V | [lectures/mosfet-iv](https://github.com/ECE335/interactive-notebooks/tree/main/lectures/mosfet-iv) | [ece335.github.io/mosfet-iv](https://ece335.github.io/mosfet-iv) |
 | pn Junction under Illumination and Solar Cells | [lectures/pn-junction-light](https://github.com/ECE335/interactive-notebooks/tree/main/lectures/pn-junction-light) | [ece335.github.io/pn-junction-light](https://ece335.github.io/pn-junction-light) |
+| Bipolar Junction Transistor | [lectures/bjt](https://github.com/ECE335/interactive-notebooks/tree/main/lectures/bjt) | [ece335.github.io/bjt](https://ece335.github.io/bjt) |
 
 ## Adding a notebook later
 
